@@ -1,0 +1,16 @@
+# Smackhem (Alpha) Versioning
+Versioning rules. Loose versioning connected to feature milestones, until alpha. This will allow for more freedom in speedily bootstrapping the 3D and 2D engines.
+
+- Major.Minor.Patch
+  - x.x.x
+  - Major denotes a major platform/engine release.
+  - Minor denotes new (usually breaking or semi-big) milestone features.
+  - Patch denotes minor fixes, text changes, and smaller features.
+
+## Version 0.1.1: 3D Camera movement
+- Can move the camera with mouse and controller
+- Visible triangle moves/warps/moves out of view (second hurdle)
+
+## Version 0.1.0: Scaffolding and render 3D environment
+- Workflow designed in-code, gameloop -> core engine -> systems -> render/audio/input -> Platform logic
+- A triangle renders via webGL (first hurdle)
