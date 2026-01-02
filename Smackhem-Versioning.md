@@ -7,7 +7,9 @@ Versioning rules. Loose versioning connected to feature milestones, until alpha.
   - Minor denotes new (usually breaking or semi-big) milestone features.
   - Patch denotes minor fixes, text changes, and smaller features.
 
-## Version 0.3: More shapes
+## Version 0.3: Directional Lighting
+- Directional lighting
+- More geometric shapes and meshes
 
 ## Version 0.2: Playable! Kinda...
 
