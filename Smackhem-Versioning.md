@@ -7,15 +7,20 @@ Versioning rules. Loose versioning connected to feature milestones, until alpha.
   - Minor denotes new (usually breaking or semi-big) milestone features.
   - Patch denotes minor fixes, text changes, and smaller features.
 
+## Version 0.3: More shapes
+
 ## Version 0.2: Playable! Kinda...
+
 - Movement (wasd, arrow keys, and left control stick)
 - A radius of 6 chunks load around the player load with a cube in the middle to add perspective 
 - Chunks outside the radius unload
 
 ## Version 0.1.1: 3D Camera movement
+
 - Can move the camera with mouse and controller
 - Visible triangle moves/warps/moves out of view (second hurdle)
 
 ## Version 0.1.0: Scaffolding and render 3D environment
+
 - Workflow designed in-code, gameloop -> core engine -> systems -> render/audio/input -> Platform logic
 - A triangle renders via webGL (first hurdle)
