@@ -8,13 +8,19 @@ Versioning rules. Loose versioning connected to feature milestones, until alpha.
   - Patch denotes minor fixes, text changes, and smaller features.
 
 ## Version 0.6: Alpha
+"It's not too bad. Time to ask for a handful of friends to play-test"
+
 - TBD
 
 ## Version 0.5: Pre-alpha
+"It's a game" *shrug*
+
 - TBD
 
 ## Version 0.4: Game systems
-- TBD
+- Skeleton stats
+- Skeleton combat
+- Skeleton enemy (not literal)
 
 ## Version 0.3: Directional Lighting
 - Directional lighting
