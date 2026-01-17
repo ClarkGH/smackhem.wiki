@@ -1,4 +1,4 @@
-# Smackhem (Alpha) Versioning
+# Smackhem Versioning
 Versioning rules. Loose versioning connected to feature milestones, until alpha. This will allow for more freedom in speedily bootstrapping the 3D and 2D engines.
 
 - Major.Minor.Patch
