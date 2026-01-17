@@ -7,6 +7,12 @@ Versioning rules. Loose versioning connected to feature milestones, until alpha.
   - Minor denotes new (usually breaking or semi-big) milestone features.
   - Patch denotes minor fixes, text changes, and smaller features.
 
+## Version 0.6: Alpha
+- TBD
+
+## Version 0.5: Pre-alpha
+- TBD
+
 ## Version 0.4: Game systems
 - TBD
 
