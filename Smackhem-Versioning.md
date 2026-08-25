@@ -21,6 +21,7 @@ Versioning rules. Loose versioning connected to feature milestones, until alpha.
 - Skeleton stats
 - Skeleton combat
 - Skeleton enemy (not literal)
+- Blended Directional Lighting
 
 ## Version 0.3: Directional Lighting
 - Directional lighting
