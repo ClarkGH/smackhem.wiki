@@ -22,14 +22,14 @@ Versioning rules. Loose versioning connected to feature milestones, until alpha.
 - Skeleton combat
 - Skeleton enemy (not literal)
 
-## Version 0.3.1: Breaking: World Boundaries
+## Version 0.3.1: Breaking: World Boundaries, Lighting improvements, and Scene creation.
 - Breaking Change: JSON chunk version update to add map boundaries
 - Lighting effects updated. Celestial bodies are brighter and lighting blends. Orthographic 2D sprites are affected by directional lighting
 - If connecting chunk does not exist, collision against an invisible wall will occur against edge
 - If no chunk exists, wander an empty plane for eternity
 - Orthographic 2D sprites collide against 3D world objects
 - Orthographic 2D sprites collide against 3D world barrier (box)
-- 'e' opens a Window that will eventually represent the 2D gameplay aspect
+- 'e' opens a Window that will eventually represent the 2D scene gameplay aspect. Dysfunctional, this was where I left off before taking half a year away from the code.
 
 ## Version 0.3: Directional Lighting
 - Directional lighting
