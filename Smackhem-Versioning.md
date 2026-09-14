@@ -30,6 +30,7 @@ Versioning rules. Loose versioning connected to feature milestones, until alpha.
 - Orthographic 2D sprites collide against 3D world objects
 - Orthographic 2D sprites collide against 3D world barrier (box)
 - 'e' opens a Window that will eventually represent the 2D scene gameplay aspect. Dysfunctional, this was where I left off before taking half a year away from the code
+- Various performance fixes and technical debt solutioning
 
 ## Version 0.3: Directional Lighting
 - Directional lighting
