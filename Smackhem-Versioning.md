@@ -33,7 +33,7 @@ We are no longer posting updates to github
 - 2.5D sprites collide against 3D world objects
 - 2.5D sprites collide against 3D world barrier (box)
 - 'e' opens a Window that will eventually represent the 2D scene gameplay aspect. Dysfunctional, this was where I left off before taking half a year away from the code
-- Various performance fixes and technical debt solutioning
+- Various performance fixes and technical debt solutioning. Compilation speed cut down by ~50ms, was ~165ms and is now ~115ms (my machine only).
 - Config updates to follow typescript's evolving preferences
 
 Older Collision System Lived in the renderer
