@@ -32,6 +32,35 @@ Versioning rules. Loose versioning connected to feature milestones, until alpha.
 - 'e' opens a Window that will eventually represent the 2D scene gameplay aspect. Dysfunctional, this was where I left off before taking half a year away from the code
 - Various performance fixes and technical debt solutioning
 
+Old Collision System Lived in the renderer
+
+              World
+                │
+              meshes
+                │
+                ▼
+            Renderer
+                │
+                │
+        "Oh, I need collision?"
+                │
+                ▼
+       inspect the mesh
+                │
+                ▼
+         make an AABB
+
+New Collision system is dictated by the chunks instead.
+
+                    Chunk
+                 /         \
+                /           \
+           rendering      collision
+              data           data
+                │              │
+                ▼              ▼
+            Renderer      Collision System
+
 ## Version 0.3: Directional Lighting
 - Directional lighting
 - More geometric shapes and meshes
