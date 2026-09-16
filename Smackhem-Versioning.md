@@ -32,7 +32,7 @@ Versioning rules. Loose versioning connected to feature milestones, until alpha.
 - 'e' opens a Window that will eventually represent the 2D scene gameplay aspect. Dysfunctional, this was where I left off before taking half a year away from the code
 - Various performance fixes and technical debt solutioning
 
-Old Collision System Lived in the renderer
+Older Collision System Lived in the renderer
 
               World
                 │
@@ -50,7 +50,7 @@ Old Collision System Lived in the renderer
                 ▼
          make an AABB
 
-New Collision system is dictated by the chunks instead.
+0.3.1 Collision system is dictated by the chunks instead.
 
                     Chunk
                  /         \
