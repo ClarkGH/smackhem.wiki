@@ -30,6 +30,63 @@ We are no longer posting updates to github
 - Functional scenes
 
 ## Version 0.3.1: World Boundaries, Lighting improvements, and Scene creation.
+Simplified overview as of 0.3.1
+```mermaid
+flowchart TB
+    Main["main.ts<br/>Entry Point"]
+
+    subgraph Platform["Platform Layer"]
+        WebBootstrap["webBootstrap.ts"]
+        WebInput["WebInput"]
+        WebClock["WebClock"]
+        WebRenderer["WebGLRenderer"]
+        DebugHUD["debugHUD.ts"]
+    end
+
+    subgraph Services["Service Interfaces"]
+        Renderer["Renderer interface"]
+        AssetLoader["AssetLoader / ChunkLoader"]
+    end
+
+    subgraph Core["Core — platform agnostic"]
+        GameLoop["GameLoop<br/>simulation + orchestration"]
+        Camera["Camera"]
+        World["World"]
+        Instance["Instance"]
+        Collision["Collision"]
+        Math["Math / Helpers"]
+    end
+
+    subgraph Data["Data"]
+        ChunkData["Chunk JSON"]
+    end
+
+    Main --> WebBootstrap
+
+    WebBootstrap --> WebInput
+    WebBootstrap --> WebClock
+    WebBootstrap --> WebRenderer
+    WebBootstrap --> DebugHUD
+
+    WebRenderer -. implements .-> Renderer
+    WebBootstrap --> GameLoop
+    WebBootstrap --> Renderer
+    WebBootstrap --> AssetLoader
+
+    GameLoop --> Camera
+    GameLoop --> World
+    GameLoop --> Instance
+    GameLoop --> Collision
+    GameLoop --> Renderer
+    GameLoop --> DebugHUD
+    GameLoop --> AssetLoader
+    GameLoop --> Math
+
+    AssetLoader --> ChunkData
+    AssetLoader --> World
+
+    World --> Collision
+```
 - BREAKING: Bounds have been removed from the map chunks' json format. Won't affect anything but will break earlier versions of code.
 - Lighting effects updated. Celestial bodies are brighter and lighting blends. Quad Billboards are affected by directional lighting
 - If connecting chunk does not exist, collision against an invisible wall will occur against edge
