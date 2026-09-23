@@ -31,7 +31,7 @@ We are no longer posting updates to github
 
 ## Version 0.3.1: World Boundaries, Lighting improvements, and Scene creation.
 - BREAKING: Bounds have been removed from the map chunks' json format. Won't affect anything but will break earlier versions of code.
-- Lighting effects updated. Celestial bodies are brighter and lighting blends. Orthographic 2D sprites are affected by directional lighting
+- Lighting effects updated. Celestial bodies are brighter and lighting blends. Quad Billboards are affected by directional lighting
 - If connecting chunk does not exist, collision against an invisible wall will occur against edge
 - If no chunk exists, wander an empty plane for eternity. Functionality remains, but we didn't lose it
 - 2.5D sprites collide against 3D world objects
