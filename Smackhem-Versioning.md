@@ -24,6 +24,10 @@ We are no longer posting updates to github
 - Skeleton stats
 - Skeleton combat
 - Skeleton enemy (not literal)
+- Synchronous Pub / Sub event bus (for typescript, at least)
+- Shadows
+- Audio System
+- Functional scenes
 
 ## Version 0.3.1: World Boundaries, Lighting improvements, and Scene creation.
 - BREAKING: Bounds have been removed from the map chunks' json format. Won't affect anything but will break earlier versions of code.
