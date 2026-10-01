@@ -20,7 +20,7 @@ We are no longer posting updates to github
 
 - TBD
 
-## Version 0.4: Game systems
+## Version 0.4: v1 Game Systems
 - Skeleton stats
 - Skeleton combat
 - Skeleton enemy (not literal)
