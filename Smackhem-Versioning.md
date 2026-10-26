@@ -22,7 +22,7 @@ All the free code I've written is "ours" until to this point. MIT license ends p
 - Skeleton combat
 - Skeleton enemy (not literal)
 - Synchronous Pub / Sub event bus (for typescript, at least)
-- Shadows
+- Lighting overhaul. Shadows, clouds, colors, and fog.
 - Audio System
 - Functional scenes
 
