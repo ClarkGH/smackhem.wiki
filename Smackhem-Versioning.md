@@ -7,17 +7,14 @@ Versioning rules. Loose versioning connected to feature milestones, until alpha.
   - Minor denotes new (usually breaking or semi-big) milestone features
   - Patch denotes minor fixes, text changes, and smaller features
 
-## Version 0.7: Refined Alpha
-We are no longer posting updates to github
-
-## Version 0.6: Alpha
-"It's not too bad. Time to ask for a handful of friends to play-test"
-
-- TBD
-
 ## Version 0.5: Pre-alpha
-"It's a game" *shrug*
+All the free code I've written is "ours" until to this point. MIT license ends past this point. The devs need to feed their children.
+"It's a game engine"
 
+- No more code available to the public
+- Downloadable tech demo available. If you reverse engineer it, that's silly. You have access to the code and the README, just clone/fork the repository and make you some assets and a 3D playground. A little bit of git know-how goes a long way.
+- FFI bridge has been started
+- Realistic major minor and patch update process is now implemented
 - TBD
 
 ## Version 0.4: v1 Game Systems
