@@ -7,7 +7,7 @@ Versioning rules. Loose versioning connected to feature milestones, until alpha.
   - Minor denotes new (usually breaking or semi-big) milestone features
   - Patch denotes minor fixes, text changes, and smaller features
 
-## Version 0.5: Pre-alpha
+## Version 0.5: Pre-alpha - Unreleased
 All the free code I've written is "ours" until to this point. MIT license ends past this point. The devs need to feed their children.
 "It's a game engine"
 
