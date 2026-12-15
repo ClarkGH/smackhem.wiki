@@ -17,14 +17,59 @@ All the free code I've written is "ours" until to this point. MIT license ends p
 - Realistic major minor and patch update process is now implemented
 - TBD
 
-## Version 0.4: v1 Game Systems
-- Skeleton stats
-- Skeleton combat
-- Skeleton enemy (not literal)
-- Synchronous Pub / Sub event bus (for typescript, at least)
-- Lighting overhaul. Shadows, clouds, colors, and fog.
-- Audio System
-- Functional scenes
+## Version 0.4.0 - Unreleased
+
+Smackhem now has a 2D side. Walk up to a door in the 3D world, step inside, and look around a 2D room. There are also fights, sound, menus and a proper sky. All music and sound effects are placeholders for now.
+
+### Added
+
+**2D scenes**
+- The investigation room, entered through a door in the 3D world. Find the key to unlock the way out
+- A looping room: walk far enough one way and you come back around the other side
+- Objects to inspect and someone to talk to
+- A scrolling backdrop, and shadows that lean away from the light
+
+**Battles**
+- Fights happen where you stand, with turns decided by a gauge that fills over time
+- Attack or run, and some enemies won't let you run
+- Wait mode pauses the gauges while you choose. Active mode doesn't
+- Beaten enemies stay gone for the rest of the run
+- Game over screen
+
+**World**
+- Characters you can talk to, with yes or no choices
+- A new sky with clouds, stars and fog, and colors that change through the day
+- Shadows cast by the sun and moon
+
+**Sound**
+- Music for exploring by day and by night, for battles, for the 2D room and for game over
+- Day and night ambience that fades from one to the other
+- Battle and menu sounds
+
+**Menus and settings**
+- Start menu and pause menu, playable with keyboard, mouse or controller
+- Saved settings for volume, look sensitivity, inverted look, battle mode, render scale and fullscreen
+- Accessibility settings for reduced motion and menu text size
+- Button prompts that match the device you're using
+- A message on screen if the game can't start or has to stop
+
+### Changed
+- Movement and looking feel the same at any frame rate, and motion is smoother on fast displays
+- Walking diagonally is no longer faster than walking straight
+- The game does far less work per frame, so there are fewer stutters
+
+### Fixed
+- Keys no longer stay stuck after you switch windows
+- Unplugging a controller, or having several connected, no longer confuses the game
+- Parts of the map that fail to load are tried again
+- The game runs when served over plain http
+
+### For developers
+- Each game mode is its own system, and the game loop runs one per tick
+- Debug screen and F3 overlay, in the dev server only
+- A boot and bundle size benchmark
+- Over 950 automated tests
+- Audio credits are in docs/RESOURCES.md
 
 ## Version 0.3.1: World Boundaries, Lighting improvements, and Scene creation.
 Simplified overview as of 0.3.1
