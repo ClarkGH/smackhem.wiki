@@ -17,7 +17,7 @@ All the free code I've written is "ours" until to this point. MIT license ends p
 - Realistic major minor and patch update process is now implemented
 - TBD
 
-## Version 0.4.0
+## 0.4.0 - 2026-12-15
 
 Smackhem now has a 2D side. Walk up to a door in the 3D world, step inside, and look around a 2D room. There are also fights, sound, menus and a proper sky. All music and sound effects are placeholders for now.
 
@@ -49,7 +49,7 @@ Smackhem now has a 2D side. Walk up to a door in the 3D world, step inside, and 
 **Menus and settings**
 - Start menu and pause menu, playable with keyboard, mouse or controller
 - Saved settings for volume, look sensitivity, inverted look, battle mode, render scale and fullscreen
-- Accessibility settings for reduced motion and menu text size
+- Accessibility settings for reduced motion, and for text size in menus, battles, conversations and button prompts
 - Button prompts that match the device you're using
 - A message on screen if the game can't start or has to stop
 
@@ -69,7 +69,7 @@ Smackhem now has a 2D side. Walk up to a door in the 3D world, step inside, and 
 - Debug screen and F3 overlay, in the dev server only
 - A boot and bundle size benchmark
 - Over 950 automated tests
-- Audio credits are in docs/RESOURCES.md
+- Audio credits are in [docs/RESOURCES.md](docs/RESOURCES.md)
 
 ## Version 0.3.1: World Boundaries, Lighting improvements, and Scene creation.
 Simplified overview as of 0.3.1
