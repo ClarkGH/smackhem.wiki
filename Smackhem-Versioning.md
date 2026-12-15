@@ -17,7 +17,7 @@ All the free code I've written is "ours" until to this point. MIT license ends p
 - Realistic major minor and patch update process is now implemented
 - TBD
 
-## Version 0.4.0 - Unreleased
+## Version 0.4.0
 
 Smackhem now has a 2D side. Walk up to a door in the 3D world, step inside, and look around a 2D room. There are also fights, sound, menus and a proper sky. All music and sound effects are placeholders for now.
 
